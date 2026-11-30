@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+        content="D2CFood - Dự án nền tảng đặt món ăn và giao hàng trên Android.">
+  <title>D2CFood | Food Ordering Platform</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f9f2;
+      color: #283321;
+      line-height: 1.6;
+    }
+    header {
+      background: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e6eadf;
+    }
+    .logo {
+      color: #5d7334;
+      font-size: 25px;
+      font-weight: 800;
+    }
+    nav a {
+      color: #536345;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+    .hero {
+      padding: 90px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #eef5df, #ffffff);
+    }
+    .tag {
+      display: inline-block;
+      background: #e2ebd1;
+      color: #526b29;
+      padding: 7px 16px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 50px);
+      line-height: 1.2;
+      margin: 22px auto;
+      max-width: 750px;
+    }
+    .hero p {
+      color: #63705b;
+      max-width: 650px;
+      margin: auto;
+    }
+    section {
+      padding: 65px 8%;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 { text-align: center; font-size: 30px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 16px;
+      border: 1px solid #e7ebdf;
+      box-shadow: 0 5px 18px #26330e09;
+    }
+    .card .symbol { font-size: 34px; }
+    .card h3 { color: #4e6628; }
+    .card p { color: #677260; font-size: 14px; }
+    .tech { text-align: center; }
+    .tech span {
+      display: inline-block;
+      margin: 8px;
+      padding: 10px 20px;
+      background: #e4ecd7;
+      border-radius: 30px;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #dce8c8;
+      background: #3d5424;
+    }
+    @media (max-width: 600px) {
+      header { padding: 16px 20px; }
+      nav a { margin-left: 8px; font-size: 13px; }
+      section { padding: 45px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🍽 D2CFood</div>
+    <nav>
+      <a href="#features">Tính năng</a>
+      <a href="#technology">Công nghệ</a>
+      <a href="#about">Giới thiệu</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <span class="tag">Android Food Ordering Platform</span>
+    <h1>Đặt món dễ dàng.<br>Giao hàng tiện lợi.</h1>
+    <p>
+      D2CFood là dự án ứng dụng đặt món ăn trên Android,
+      kết nối khách hàng với cửa hàng, hỗ trợ quản lý
+      thực đơn, đặt hàng và tích hợp dịch vụ giao nhận.
+    </p>
+  </div>
+
+  <section id="features">
+    <h2>Chức năng chính</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="symbol">🍔</div>
+        <h3>Đặt món trực tuyến</h3>
+        <p>Xem thực đơn, chọn món, topping,
+           kích cỡ và quản lý giỏ hàng.</p>
+      </div>
+      <div class="card">
+        <div class="symbol">🏪</div>
+        <h3>Quản lý cửa hàng</h3>
+        <p>Hỗ trợ chủ quán quản lý nhóm món,
+           giá bán và trạng thái đơn hàng.</p>
+      </div>
+      <div class="card">
+        <div class="symbol">🛵</div>
+        <h3>Giao hàng Ahamove</h3>
+        <p>Tích hợp Ahamove Staging để kiểm thử
+           báo giá và quy trình giao hàng.</p>
+      </div>
+      <div class="card">
+        <div class="symbol">💳</div>
+        <h3>Thanh toán trực tuyến</h3>
+        <p>Đang phát triển tích hợp VNPay Sandbox
+           để kiểm thử thanh toán trước và hoàn tiền.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="technology" class="tech">
+    <h2>Công nghệ sử dụng</h2>
+    <span>Android</span>
+    <span>Kotlin</span>
+    <span>Firebase</span>
+    <span>Cloud Functions</span>
+    <span>Firestore</span>
+    <span>Ahamove API</span>
+    <span>VNPay Sandbox</span>
+  </section>
+
+  <section id="about">
+    <h2>Về dự án D2CFood</h2>
+    <p style="text-align:center; max-width:750px; margin:auto">
+      D2CFood là dự án phát triển phần mềm trên nền tảng
+      Android, tập trung vào quản lý đơn hàng, tích hợp
+      dịch vụ giao nhận và thanh toán điện tử.
+      Website này được tạo để giới thiệu dự án
+      và phục vụ quá trình nghiên cứu, kiểm thử tích hợp.
+    </p>
+  </section>
+
+  <footer>
+    © 2026 D2CFood · Student Software Project
+  </footer>
+
+</body>
+</html>
